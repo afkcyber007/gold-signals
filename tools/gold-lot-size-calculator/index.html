@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold Lot Size Calculator (XAU/USD) — Position Size &amp; Pip Value</title>
+<meta name="description" content="Free XAU/USD lot size calculator. Enter account balance, risk % and stop-loss to get the correct gold position size, pip value and dollar risk instantly.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:site_name" content="AurumDesk">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gold Lot Size Calculator">
+<meta property="og:description" content="Free XAU/USD lot size calculator. Enter account balance, risk % and stop-loss to get the correct gold position size, pip value and dollar risk instantly.">
+<meta property="og:image" content="/gold-signals/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gold Lot Size Calculator">
+<meta name="twitter:description" content="Free XAU/USD lot size calculator. Enter account balance, risk % and stop-loss to get the correct gold position size, pip value and dollar risk instantly.">
+<meta name="twitter:image" content="/gold-signals/assets/img/og-image.png">
+
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="/gold-signals/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/gold-signals/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/gold-signals/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://s3.tradingview.com" crossorigin>
+
+<link rel="stylesheet" href="/gold-signals/assets/css/style.css?v=202612021848">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "/gold-signals/"}, {"@type": "ListItem", "position": 2, "name": "Gold Lot Size Calculator", "item": "/gold-signals/tools/gold-lot-size-calculator/"}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="brand" href="/gold-signals/" aria-label="AurumDesk home">
+      <img src="/gold-signals/assets/img/logo.svg" alt="" width="34" height="34">
+      <span class="brand-name">AurumDesk</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span class="sr-only">Menu</span><span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="/gold-signals/gold-signals/">Gold Signals</a>
+      <a href="/gold-signals/live-gold-price/">Live Gold Price</a>
+      <a href="/gold-signals/tools/gold-lot-size-calculator/">Lot Size Calculator</a>
+      <a href="/gold-signals/blog/">Learn</a>
+      <a href="/gold-signals/faq/">FAQ</a>
+      <a class="btn btn-tg btn-sm" href="https://t.me/yourchannel" target="_blank" rel="noopener" data-track="header_telegram">
+<svg class="tg-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.78 15.27 9.6 19.3c.36 0 .52-.16.71-.35l1.7-1.63 3.53 2.58c.65.36 1.11.17 1.29-.6l2.33-10.94c.21-.97-.35-1.35-.98-1.12L4.5 12.5c-.94.37-.93.9-.16 1.13l3.5 1.1 8.13-5.13c.38-.25.73-.11.44.14z"/></svg> Join Telegram
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero">
+  <div class="container narrow">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/gold-signals/">Home</a> <span>/</span> <span aria-current="page">Lot Size Calculator</span></nav>
+    <h1>Gold lot size calculator (XAU/USD)</h1>
+<p class="page-lead">Work out the right position size for every gold trade from your balance, risk % and stop-loss.</p>  </div>
+</section>
+<section class="section section-tight">
+  <div class="container wide">
+    <div class="prose">
+      <div class="calc" data-calc>
+  <form class="calc-panel" onsubmit="return false" aria-label="Lot size inputs">
+    <div class="calc-row">
+      <div class="calc-field">
+        <label for="c-balance">Account balance</label>
+        <div class="calc-input"><span>$</span><input id="c-balance" type="number" inputmode="decimal" min="0" step="any" value="5000"></div>
+      </div>
+      <div class="calc-field">
+        <label for="c-risk">Risk per trade</label>
+        <div class="calc-input"><input id="c-risk" type="number" inputmode="decimal" min="0" step="0.1" value="1"><span>%</span></div>
+      </div>
+    </div>
+    <div class="calc-toggle" role="group" aria-label="Stop-loss input mode">
+      <button type="button" class="is-active" data-mode="prices">Entry &amp; stop price</button>
+      <button type="button" data-mode="distance">Stop distance</button>
+    </div>
+    <div class="calc-row" data-show="prices">
+      <div class="calc-field">
+        <label for="c-entry">Entry price</label>
+        <div class="calc-input"><input id="c-entry" type="number" inputmode="decimal" step="0.01" value="4118.50"></div>
+      </div>
+      <div class="calc-field">
+        <label for="c-stop">Stop-loss price</label>
+        <div class="calc-input"><input id="c-stop" type="number" inputmode="decimal" step="0.01" value="4108.00"></div>
+      </div>
+    </div>
+    <div class="calc-row" data-show="distance" hidden>
+      <div class="calc-field">
+        <label for="c-dist">Stop distance</label>
+        <div class="calc-input"><input id="c-dist" type="number" inputmode="decimal" min="0" step="any" value="100"><select id="c-dist-unit" aria-label="Distance unit"><option value="pips" selected>pips</option><option value="usd">$ price move</option></select></div>
+      </div>
+      <div class="calc-field">
+        <label for="c-pip">Pip size</label>
+        <div class="calc-input"><select id="c-pip"><option value="0.1" selected>0.10 (most common)</option><option value="0.01">0.01</option><option value="1">1.00</option></select></div>
+        <small>Brokers define a gold "pip" differently — check yours.</small>
+      </div>
+    </div>
+    <div class="calc-field">
+      <label for="c-contract">Contract size (ounces per 1.00 lot)</label>
+      <div class="calc-input"><input id="c-contract" type="number" inputmode="numeric" min="1" step="1" value="100"><span>oz</span></div>
+      <small>100 oz is standard for XAU/USD at most brokers. Check your broker's contract specifications.</small>
+    </div>
+  </form>
+
+  <div class="calc-panel calc-results" aria-live="polite">
+    <div class="calc-big"><span>Position size</span><output id="r-lots">0.00</output><span>lots</span></div>
+    <div class="calc-out"><span>Amount at risk</span><output id="r-risk">—</output></div>
+    <div class="calc-out"><span>Stop distance</span><output id="r-dist">—</output></div>
+    <div class="calc-out"><span>Ounces</span><output id="r-oz">—</output></div>
+    <div class="calc-out"><span>Value per $1 move</span><output id="r-per-dollar">—</output></div>
+    <div class="calc-out"><span>Value per pip</span><output id="r-per-pip">—</output></div>
+    <div class="calc-out"><span>Actual risk at this size</span><output id="r-actual">—</output></div>
+    <p class="calc-warn" id="r-warn"></p>
+  </div>
+</div>
+
+<h2 id="how-the-gold-lot-size-formula-works">How the gold lot size formula works</h2>
+<p>For XAU/USD, one standard lot is usually <strong>100 troy ounces</strong>. That means every <strong>$1.00 move</strong> in the gold price changes the value of a 1.00-lot position by <strong>$100</strong>.</p>
+<pre><code>Risk amount ($)  = Account balance × Risk %
+Lot size         = Risk amount ÷ (Stop distance in $ × Contract size)
+</code></pre>
+<p><strong>Example:</strong> a $5,000 account risking 1% has $50 at risk. With a stop-loss $5.00 away from entry:
+$50 ÷ ($5.00 × 100) = <strong>0.10 lots</strong>.</p>
+<p>The result is rounded <strong>down</strong> to the nearest 0.01 lot so you never risk more than planned.</p>
+<h2 id="gold-pip-value-cheat-sheet-100-oz-contract">Gold pip value cheat sheet (100 oz contract)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Lot size</th>
+<th>Ounces</th>
+<th>Value per $1.00 move</th>
+<th>Value per $0.10 &ldquo;pip&rdquo;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.01 (micro)</td>
+<td>1 oz</td>
+<td>$1</td>
+<td>$0.10</td>
+</tr>
+<tr>
+<td>0.10 (mini)</td>
+<td>10 oz</td>
+<td>$10</td>
+<td>$1</td>
+</tr>
+<tr>
+<td>0.50</td>
+<td>50 oz</td>
+<td>$50</td>
+<td>$5</td>
+</tr>
+<tr>
+<td>1.00 (standard)</td>
+<td>100 oz</td>
+<td>$100</td>
+<td>$10</td>
+</tr>
+</tbody>
+</table></div>
+<p>Read the full explanation in <a href="/gold-signals/blog/xauusd-lot-size-pip-value/">XAU/USD lot size and pip value explained</a>, and learn why risk per trade matters in our <a href="/gold-signals/blog/gold-risk-management-guide/">gold risk management guide</a>.</p>
+<div class="callout"><p>This calculator assumes a USD-denominated account. It does not include spread, commission or slippage — in fast markets your actual loss can exceed the planned amount.</p></div>
+    </div>
+  </div>
+</section>
+<section class="cta-band">
+  <div class="container cta-band-inner">
+    <div>
+      <h2>Get gold signals on Telegram</h2>
+      <p>Entry, stop-loss and take-profit on every XAU/USD setup.</p>
+    </div>
+    <a class="btn btn-tg btn-lg" href="https://t.me/yourchannel" target="_blank" rel="noopener" data-track="page_band"><svg class="tg-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.78 15.27 9.6 19.3c.36 0 .52-.16.71-.35l1.7-1.63 3.53 2.58c.65.36 1.11.17 1.29-.6l2.33-10.94c.21-.97-.35-1.35-.98-1.12L4.5 12.5c-.94.37-.93.9-.16 1.13l3.5 1.1 8.13-5.13c.38-.25.73-.11.44.14z"/></svg> Join free channel</a>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="/gold-signals/">
+        <img src="/gold-signals/assets/img/logo.svg" alt="" width="30" height="30" loading="lazy">
+        <span class="brand-name">AurumDesk</span>
+      </a>
+      <p>XAU/USD trading signals &amp; gold market education.</p>
+      <a class="btn btn-tg btn-sm" href="https://t.me/yourchannel" target="_blank" rel="noopener" data-track="footer_telegram">
+<svg class="tg-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.78 15.27 9.6 19.3c.36 0 .52-.16.71-.35l1.7-1.63 3.53 2.58c.65.36 1.11.17 1.29-.6l2.33-10.94c.21-.97-.35-1.35-.98-1.12L4.5 12.5c-.94.37-.93.9-.16 1.13l3.5 1.1 8.13-5.13c.38-.25.73-.11.44.14z"/></svg> @yourchannel
+      </a>
+    </div>
+    <div>
+      <h2 class="footer-title">Signals</h2>
+      <ul>
+        <li><a href="/gold-signals/gold-signals/">XAU/USD signals</a></li>
+        <li><a href="https://t.me/yourchannel" target="_blank" rel="noopener">Free Telegram channel</a></li>
+        <li><a href="https://t.me/yourchannel" target="_blank" rel="noopener">VIP access</a></li>
+        <li><a href="/gold-signals/live-gold-price/">Live gold price</a></li>
+        <li><a href="/gold-signals/tools/gold-lot-size-calculator/">Gold lot size calculator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title">Learn</h2>
+      <ul>
+        <li><a href="/gold-signals/blog/category/beginner-guides/">Beginner Guides</a></li>
+        <li><a href="/gold-signals/blog/category/strategies/">Trading Strategies</a></li>
+        <li><a href="/gold-signals/blog/category/fundamentals/">Gold Fundamentals</a></li>
+        <li><a href="/gold-signals/blog/category/risk-management/">Risk Management</a></li>
+        <li><a href="/gold-signals/blog/category/signals/">Signals &amp; Providers</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title">Company</h2>
+      <ul>
+        <li><a href="/gold-signals/about/">About us</a></li>
+        <li><a href="/gold-signals/contact/">Contact</a></li>
+        <li><a href="/gold-signals/faq/">FAQ</a></li>
+        <li><a href="/gold-signals/risk-disclaimer/">Risk disclaimer</a></li>
+        <li><a href="/gold-signals/privacy-policy/">Privacy policy</a></li>
+        <li><a href="/gold-signals/terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-risk">
+    <p><strong>Risk warning:</strong> Trading gold (XAU/USD), CFDs and other leveraged products carries a high level of risk and may not be suitable for all investors. You can lose more than your initial deposit. Signals and content on this website are for educational and informational purposes only and are not financial advice. Past performance does not guarantee future results.</p>
+    <p class="footer-copy">© 2026 AurumDesk. All rights reserved. </p>
+  </div>
+</footer>
+
+<div class="tg-bubble" data-bubble data-delay="6">
+  <div class="tg-bubble-card" data-bubble-card hidden>
+    <button class="tg-bubble-close" type="button" aria-label="Close" data-bubble-close>&times;</button>
+    <div class="tg-bubble-head">
+      <img src="/gold-signals/assets/img/logo.svg" alt="" width="36" height="36" loading="lazy">
+      <div><strong>AurumDesk</strong><span class="tg-online">Online on Telegram</span></div>
+    </div>
+    <p class="tg-bubble-msg"><strong>Free gold signals 👋</strong><br>Get XAU/USD setups and daily analysis on our Telegram channel.</p>
+    <div class="tg-bubble-actions">
+      <a class="btn btn-tg btn-block" href="https://t.me/yourchannel" target="_blank" rel="noopener" data-track="bubble_free"><svg class="tg-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.78 15.27 9.6 19.3c.36 0 .52-.16.71-.35l1.7-1.63 3.53 2.58c.65.36 1.11.17 1.29-.6l2.33-10.94c.21-.97-.35-1.35-.98-1.12L4.5 12.5c-.94.37-.93.9-.16 1.13l3.5 1.1 8.13-5.13c.38-.25.73-.11.44.14z"/></svg> Join free channel</a>
+      <a class="btn btn-ghost btn-block" href="https://t.me/yourchannel" target="_blank" rel="noopener" data-track="bubble_vip">VIP signals</a>
+    </div>
+  </div>
+  <button class="tg-bubble-btn" type="button" aria-label="Open Telegram options" aria-expanded="false" data-bubble-toggle>
+    <span class="tg-bubble-pulse" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M9.78 15.27 9.6 19.3c.36 0 .52-.16.71-.35l1.7-1.63 3.53 2.58c.65.36 1.11.17 1.29-.6l2.33-10.94c.21-.97-.35-1.35-.98-1.12L4.5 12.5c-.94.37-.93.9-.16 1.13l3.5 1.1 8.13-5.13c.38-.25.73-.11.44.14z"/></svg>
+    <span class="tg-bubble-dot" aria-hidden="true">1</span>
+  </button>
+</div>
+<script src="/gold-signals/assets/js/main.js?v=202612021848" defer></script>
+<script src="/gold-signals/assets/js/calculator.js?v=202612021848" defer></script></body>
+</html>
